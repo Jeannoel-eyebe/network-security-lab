@@ -1,0 +1,8 @@
+# Lab tools and CI. Python 3.10 or newer.
+flake8>=7.1
+pytest>=8.3
+
+# Optional at runtime. tools/pcap_summary.py imports scapy only when
+# you pass --pcap. CI installs it so that path is tested. scapy is
+# GPL-licensed and is not vendored in this repository.
+scapy>=2.5
