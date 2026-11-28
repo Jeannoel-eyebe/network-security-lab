@@ -1,0 +1,11 @@
+# Synthetic flow records for tools/pcap_summary.py. Not a live capture.
+# Windows client 10.10.10.50, DMZ server 10.10.20.10, firewall 10.10.10.1,
+# Kali 10.10.30.10. One completed HTTP handshake, one unanswered SYN to SSH.
+{"ts": 1764321239.0, "src": "10.10.10.50", "dst": "10.10.10.1", "proto": "ICMP", "length": 84}
+{"ts": 1764321240.1, "src": "10.10.10.50", "dst": "10.10.20.10", "proto": "TCP", "sport": 51515, "dport": 80, "flags": "S", "length": 60}
+{"ts": 1764321240.2, "src": "10.10.20.10", "dst": "10.10.10.50", "proto": "TCP", "sport": 80, "dport": 51515, "flags": "SA", "length": 60}
+{"ts": 1764321240.3, "src": "10.10.10.50", "dst": "10.10.20.10", "proto": "TCP", "sport": 51515, "dport": 80, "flags": "A", "length": 52}
+{"ts": 1764321240.4, "src": "10.10.10.50", "dst": "10.10.20.10", "proto": "TCP", "sport": 51515, "dport": 80, "flags": "PA", "length": 120, "http_host": "lab.example"}
+{"ts": 1764321241.0, "src": "10.10.10.50", "dst": "10.10.10.1", "proto": "UDP", "sport": 53000, "dport": 53, "length": 68, "dns_query": "lab.example"}
+{"ts": 1764321241.1, "src": "10.10.10.1", "dst": "10.10.10.50", "proto": "UDP", "sport": 53, "dport": 53000, "length": 84}
+{"ts": 1764321300.0, "src": "10.10.30.10", "dst": "10.10.20.10", "proto": "TCP", "sport": 52000, "dport": 22, "flags": "SYN", "length": 60}

@@ -1,0 +1,29 @@
+# Synthetic SSH log for the lab parser. Not from a live system.
+# ubuntu-dmz is 10.10.20.10. 10.10.30.10 is the lab Kali host.
+# 203.0.113.50 is TEST-NET-3 (RFC 5737), a fictional source, not a host
+# the scanner is allowed to contact.
+
+Nov 28 09:14:01 ubuntu-dmz sshd[2201]: Failed password for invalid user admin from 10.10.30.10 port 51002 ssh2
+Nov 28 09:14:03 ubuntu-dmz sshd[2202]: Failed password for invalid user admin from 10.10.30.10 port 51004 ssh2
+Nov 28 09:14:05 ubuntu-dmz sshd[2203]: Failed password for root from 10.10.30.10 port 51006 ssh2
+Nov 28 09:14:07 ubuntu-dmz sshd[2204]: Failed password for root from 10.10.30.10 port 51008 ssh2
+Nov 28 09:14:09 ubuntu-dmz sshd[2205]: Failed password for invalid user oracle from 10.10.30.10 port 51010 ssh2
+Nov 28 09:14:11 ubuntu-dmz sshd[2206]: Failed password for invalid user test from 10.10.30.10 port 51012 ssh2
+Nov 28 09:14:13 ubuntu-dmz sshd[2207]: Failed password for invalid user admin from 10.10.30.10 port 51014 ssh2
+Nov 28 09:14:15 ubuntu-dmz sshd[2208]: Failed password for root from 10.10.30.10 port 51016 ssh2
+Nov 28 09:14:17 ubuntu-dmz sshd[2209]: Failed password for invalid user guest from 10.10.30.10 port 51018 ssh2
+Nov 28 09:14:19 ubuntu-dmz sshd[2210]: Failed password for invalid user pi from 10.10.30.10 port 51020 ssh2
+Nov 28 09:14:21 ubuntu-dmz sshd[2211]: Connection closed by authenticating user root 10.10.30.10 port 51020 [preauth]
+
+Nov 28 09:15:01 ubuntu-dmz sshd[2301]: Failed password for labuser from 10.10.10.50 port 51501 ssh2
+Nov 28 09:15:20 ubuntu-dmz sshd[2302]: Accepted password for labuser from 10.10.10.50 port 51502 ssh2
+Nov 28 09:15:40 ubuntu-dmz sshd[2302]: Disconnected from user labuser 10.10.10.50 port 51502
+Nov 28 09:16:00 ubuntu-dmz sudo[2303]: labuser : TTY=pts/0 ; PWD=/home/labuser ; USER=root ; COMMAND=/usr/bin/id
+Nov 28 09:16:05 ubuntu-dmz CRON[2304]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+
+Nov 28 09:22:01 ubuntu-dmz sshd[2401]: Failed password for root from 203.0.113.50 port 52001 ssh2
+Nov 28 09:22:03 ubuntu-dmz sshd[2402]: Failed password for root from 203.0.113.50 port 52003 ssh2
+Nov 28 09:22:05 ubuntu-dmz sshd[2403]: Failed password for invalid user ubuntu from 203.0.113.50 port 52005 ssh2
+Nov 28 09:22:07 ubuntu-dmz sshd[2404]: Failed password for root from 203.0.113.50 port 52007 ssh2
+Nov 28 09:22:09 ubuntu-dmz sshd[2405]: Failed password for invalid user ubuntu from 203.0.113.50 port 52009 ssh2
+Nov 28 09:22:11 ubuntu-dmz sshd[2406]: Failed password for root from 203.0.113.50 port 52011 ssh2
